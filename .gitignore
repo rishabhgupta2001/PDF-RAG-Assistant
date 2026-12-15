@@ -34,3 +34,4 @@ data/extracted_images/*
 Thumbs.db
 .vscode/
 .idea/
+.venv312/
